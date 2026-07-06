@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamer Store | Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body d-flex align-items-center justify-content-center">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <div class="card card-login p-4 border border-neon shadow-lg">
+                    <div class="text-center mb-4">
+                        <a class="navbar-brand font-orbitron fs-3" href="index.html">
+                            <i class="fa-solid fa-gamepad text-neon"></i> GAMER<span class="text-neon">STORE</span>
+                        </a>
+                        <p class="text-muted mt-2">Área de Acesso do Jogador</p>
+                    </div>
+
+                    <div id="loginAlert" class="alert alert-danger d-none" role="alert"></div>
+
+                    <form id="formLogin" novalidate>
+                        <div class="mb-3">
+                            <label for="email" class="form-label text-light">E-mail</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-dark-light border-secondary text-muted"><i class="fa-solid fa-envelope"></i></span>
+                                <input type="email" class="form-control bg-dark border-secondary text-light" id="email" placeholder="nome@provedor.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="password" class="form-label text-light">Senha</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-dark-light border-secondary text-muted"><i class="fa-solid fa-lock"></i></span>
+                                <input type="password" class="form-control bg-dark border-secondary text-light" id="password" placeholder="Digite sua senha" required>
+                                <button class="btn btn-outline-secondary" type="button" id="btnTogglePassword">
+                                    <i class="fa-solid fa-eye text-neon" id="eyeIcon"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-neon w-100 py-2 mb-3 font-orbitron">ENTRAR NO JOGO</button>
+                    </form>
+
+                    <div class="text-center links-login">
+                        <a href="#" class="d-block mb-2 text-decoration-none" id="linkEsqueci">Esqueci minha senha</a>
+                        <a href="#" class="text-neon text-decoration-none" id="linkCriar">Criar nova conta</a>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <a href="index.html" class="text-muted text-decoration-none text-hover-neon"><i class="fa-solid fa-arrow-left me-2"></i>Voltar para a Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

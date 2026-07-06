@@ -1,0 +1,164 @@
+/* Configurações Globais e Temática Gamer (Dark/Neon) */
+:root {
+    --bg-main: #0b0c10;
+    --bg-light: #1f2833;
+    --text-primary: #c5c6c7;
+    --neon-green: #00ffcc;
+    --neon-hover: #00b38f;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Roboto', sans-serif;
+}
+
+.font-orbitron, .navbar-brand, .section-title, h2, h5 {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Customização Navbar */
+.bg-gamer {
+    background-color: #050608 !important;
+}
+.text-neon {
+    color: var(--neon-green) !important;
+}
+.btn-neon {
+    background-color: transparent;
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+    font-family: 'Orbitron', sans-serif;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 5px rgba(0, 255, 204, 0.2);
+}
+.btn-neon:hover {
+    background-color: var(--neon-green);
+    color: #000;
+    box-shadow: 0 0 15px var(--neon-green);
+}
+
+/* Banner / Carousel Custom */
+.carousel-item {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+}
+.carousel-caption {
+    background: rgba(11, 12, 16, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    border-left: 4px solid var(--neon-green);
+}
+
+/* Seções e Cards */
+.bg-dark-light {
+    background-color: var(--bg-light);
+}
+.section-title {
+    font-weight: 700;
+    color: #ffffff;
+}
+.card-gamer {
+    background-color: #11141a;
+    border: 1px solid #2d3748;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-gamer:hover {
+    transform: translateY(-5px);
+    border-color: var(--neon-green);
+    box-shadow: 0 5px 20px rgba(0, 255, 204, 0.15);
+}
+.card-gamer .card-title {
+    color: #ffffff;
+}
+.price-tag {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.25rem;
+    color: var(--neon-green);
+    font-weight: 700;
+}
+
+/* Galeria de imagens */
+.gallery-item img {
+    transition: transform 0.4s ease;
+    cursor: pointer;
+    filter: brightness(0.8);
+}
+.gallery-item:hover img {
+    transform: scale(1.1);
+    filter: brightness(1);
+}
+
+/* Estilização da Tela de Login */
+.login-body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #050608 0%, #1a202c 100%);
+}
+.card-login {
+    background-color: rgba(17, 20, 26, 0.95);
+    border-radius: 12px;
+}
+.links-login a {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    transition: color 0.2s;
+}
+.links-login a:hover {
+    color: var(--neon-green);
+}
+.text-hover-neon:hover {
+    color: var(--neon-green) !important;
+}
+
+/* Botão Voltar ao Topo */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    z-index: 99;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    line-height: 45px;
+}
+
+/* Rodapé e Redes Sociais */
+.btn-social:hover {
+    color: var(--neon-green);
+    transform: scale(1.2);
+    transition: all 0.2s;
+}
+
+/* --- Media Queries (Responsividade) --- */
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 45vh;
+    }
+    .section-title {
+        font-size: 1.75rem;
+    }
+    .navbar-nav {
+        background-color: #050608;
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid var(--neon-green);
+        margin-top: 10px;
+    }
+    .nav-item {
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item {
+        height: 35vh;
+    }
+    .card-login {
+        padding: 20px !important;
+    }
+}

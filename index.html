@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamer Store | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-gamer fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fa-solid fa-gamepad text-neon"></i> GAMER<span class="text-neon">STORE</span></a>
+                <button class="navbar-collapse-toggle custom-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto text-center">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#destaques">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#novidades">Novidades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                        <li class="nav-item"><a class="btn btn-neon ms-lg-3 px-4" href="login.html">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mt-5 pt-3">
+        <section id="banner-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#banner-carousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#banner-carousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#banner-carousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?q=80&w=1470');">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="text-neon">Setup Upgrade 2026</h2>
+                        <p>Os melhores Notebooks e Mouses Gamers com até 40% OFF.</p>
+                        <a href="#destaques" class="btn btn-neon">Ver Ofertas</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1470');">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="text-neon">Áudio Imersivo</h2>
+                        <p>Sinta cada passo no jogo com nossa linha premium de Headsets.</p>
+                        <a href="#novidades" class="btn btn-neon">Confira</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=1470');">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="text-neon">Teclados Mecânicos</h2>
+                        <p>Precisão milimétrica e switches RGB de alta durabilidade.</p>
+                        <a href="#destaques" class="btn btn-neon">Comprar</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#banner-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#banner-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </section>
+
+        <section id="destaques" class="container my-5 py-4">
+            <h2 class="section-title text-center mb-5">Produtos em <span class="text-neon">Destaque</span></h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card card-gamer h-100">
+                        <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?q=80&w=500" class="card-img-top p-3" alt="Mouse Gamer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Mouse Gamer RGB 16000 DPI</h5>
+                            <p class="card-text text-muted">Alta precisão com switches ópticos rápidos.</p>
+                            <span class="price-tag d-block mb-3">R$ 249,90</span>
+                            <button class="btn btn-neon w-100 btn-compra">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card card-gamer h-100">
+                        <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=500" class="card-img-top p-3" alt="Monitor Gamer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Monitor Gamer 240Hz 1ms</h5>
+                            <p class="card-text text-muted">Fluidez máxima para os seus jogos competitivos.</p>
+                            <span class="price-tag d-block mb-3">R$ 1.499,00</span>
+                            <button class="btn btn-neon w-100 btn-compra">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card card-gamer h-100">
+                        <img src="https://images.unsplash.com/photo-1598550476439-6847785fce6e?q=80&w=500" class="card-img-top p-3" alt="Cadeira Gamer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Cadeira Gamer Ergonomica Black</h5>
+                            <p class="card-text text-muted">Conforto absoluto para maratonas de jogos.</p>
+                            <span class="price-tag d-block mb-3">R$ 899,00</span>
+                            <button class="btn btn-neon w-100 btn-compra">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="novidades" class="bg-dark-light py-5">
+            <div class="container">
+                <h2 class="section-title text-center mb-5">Últimos <span class="text-neon">Lançamentos</span></h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card card-gamer h-100">
+                            <span class="badge bg-danger position-absolute m-3">Novo</span>
+                            <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?q=80&w=500" class="card-img-top p-3" alt="Novo Headset">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Headset Pro Wireless 7.1</h5>
+                                <p class="card-text text-muted">Isolamento acústico ativo e som espacial.</p>
+                                <span class="price-tag d-block mb-3">R$ 599,90</span>
+                                <button class="btn btn-neon w-100 btn-compra">Adicionar ao Carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card card-gamer h-100">
+                            <span class="badge bg-danger position-absolute m-3">Novo</span>
+                            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=500" class="card-img-top p-3" alt="RTX">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Placa de Vídeo RTX 4070 Ti</h5>
+                                <p class="card-text text-muted">Ray Tracing de última geração e DLSS 3.</p>
+                                <span class="price-tag d-block mb-3">R$ 5.499,00</span>
+                                <button class="btn btn-neon w-100 btn-compra">Adicionar ao Carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card card-gamer h-100">
+                            <span class="badge bg-danger position-absolute m-3">Novo</span>
+                            <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?q=80&w=500" class="card-img-top p-3" alt="SSD M.2">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">SSD NVMe M.2 2TB</h5>
+                                <p class="card-text text-muted">Velocidades de leitura de até 7500MB/s.</p>
+                                <span class="price-tag d-block mb-3">R$ 749,00</span>
+                                <button class="btn btn-neon w-100 btn-compra">Adicionar ao Carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="container my-5 py-4">
+            <h2 class="section-title text-center mb-5">Galeria de <span class="text-neon">Setups</span></h2>
+            <div class="row g-3">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=400" class="img-fluid w-100" alt="Setup 1">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?q=80&w=400" class="img-fluid w-100" alt="Setup 2">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1600861195091-690c92f1d2cc?q=80&w=400" class="img-fluid w-100" alt="Setup 3">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="gallery-item overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=400" class="img-fluid w-100" alt="Setup 4">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato" class="bg-gamer pt-5 pb-3 border-top border-neon">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4 text-center text-md-start">
+                    <h5 class="text-neon font-orbitron mb-3">GAMER STORE</h5>
+                    <p class="text-muted">A loja oficial de quem leva os jogos a sério. Equipamentos de alto desempenho para elevar a sua gameplay.</p>
+                </div>
+                <div class="col-12 col-md-4 text-center">
+                    <h5 class="text-light font-orbitron mb-3">Contato Rápido</h5>
+                    <p class="text-muted m-0"><i class="fa-solid fa-envelope text-neon me-2"></i> suporte@gamerstore.com</p>
+                    <p class="text-muted"><i class="fa-solid fa-phone text-neon me-2"></i> (11) 4003-8922</p>
+                </div>
+                <div class="col-12 col-md-4 text-center text-md-end">
+                    <h5 class="text-light font-orbitron mb-3">Siga-nos</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-light me-3"><i class="fa-brands fa-instagram fa-lg btn-social"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fa-brands fa-discord fa-lg btn-social"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fa-brands fa-youtube fa-lg btn-social"></i></a>
+                        <a href="#" class="text-light"><i class="fa-brands fa-twitch fa-lg btn-social"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary mt-4">
+            <div class="text-center text-muted small">
+                <p class="m-0">&copy; 2026 Gamer Store. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn btn-neon" title="Voltar ao Topo"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
